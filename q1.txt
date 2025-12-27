@@ -1,0 +1,5 @@
+partyLocation
+letterShift
+isInvited
+encryptedMessage
+unencryptedMessage
